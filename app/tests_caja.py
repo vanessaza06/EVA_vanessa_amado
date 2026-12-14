@@ -266,6 +266,6 @@ class CajaModuleTests(TestCase):
 
         resp = self.client.get(reverse('caja'))
         self.assertEqual(resp.status_code, 200)
-        self.assertContains(resp, 'Control de Caja y Turnos')
+        self.assertContains(resp, 'Control de caja y turnos')
         self.assertContains(resp, 'modalConteo')
         self.assertContains(resp, 'modalCierre')
